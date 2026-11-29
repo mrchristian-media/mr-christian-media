@@ -97,10 +97,10 @@ export const PROJECTS = [
 ];
 
 export const CONTACT_INFO = {
-  phone: "+1 (555) 012-3456",
+  phone: "+2347072289756,
   email: "hello@mrchristianmedia.com",
   address: "Creative District, Suite 400, Digital City, DC 20001",
-  whatsapp: "https://wa.me/15550123456",
+  whatsapp: "https://wa.link/2tq32k",
   icons: {
     mail: Mail,
     phone: Phone,
