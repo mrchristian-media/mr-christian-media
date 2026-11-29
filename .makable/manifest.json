@@ -1,5 +1,10 @@
 {
   "format": "makable-site",
   "version": 2,
-  "projectId": "76396b32-05b1-4de3-bade-ded6f0c1b3e9"
+  "projectId": "76396b32-05b1-4de3-bade-ded6f0c1b3e9",
+  "publish": {
+    "target": "github-pages",
+    "projectName": null,
+    "siteUrl": "https://mrchristian-media.github.io/mr-christian-media/"
+  }
 }
