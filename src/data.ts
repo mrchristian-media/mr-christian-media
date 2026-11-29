@@ -98,7 +98,7 @@ export const PROJECTS = [
 
 export const CONTACT_INFO = {
   phone: "+2347072289756,
-  email: "hello@mrchristianmedia.com",
+  email: "hello@kris.engineering2007@gmail.com",
   address: "Creative District, Suite 400, Digital City, DC 20001",
   whatsapp: "https://wa.link/2tq32k",
   icons: {
