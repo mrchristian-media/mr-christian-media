@@ -1,2 +1,3 @@
-# mr-christian-media
-My website, built with makable
+# MR CHRISTIAN MEDIA
+
+Built with [makable](https://makable.tech).
