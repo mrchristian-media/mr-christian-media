@@ -1,20 +1,41 @@
 @import "tailwindcss";
 
 /*
- * Plain CSS variables (not @theme): they work both in the Vite build and in the builder's preview, where Tailwind
- * runs in the browser. Use them from Tailwind as `bg-(--bg)`, `text-(--fg)` and so on.
+ * Plain CSS variables for a minimalist black-and-white theme.
+ * These are used via Tailwind v4 utility classes like bg-(--bg), text-(--fg), etc.
  */
 :root {
   --bg: #ffffff;
-  --fg: #0a0a0a;
-  --muted: #6b7280;
-  --accent: #2563eb;
-  --font: ui-sans-serif, system-ui, sans-serif;
+  --fg: #000000;
+  --muted: #737373;
+  --accent: #000000;
+  --accent-foreground: #ffffff;
+  --border: #e5e5e5;
+  --surface: #fafafa;
+  --font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 body {
   margin: 0;
-  background: var(--bg);
+  background-color: var(--bg);
   color: var(--fg);
   font-family: var(--font);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom selection for a premium feel */
+::selection {
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+/* Ensure borders use the theme variable by default where applicable */
+* {
+  border-color: var(--border);
 }
